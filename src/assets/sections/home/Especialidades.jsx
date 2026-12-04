@@ -5,21 +5,21 @@ import { motion } from "framer-motion";
 const especialidades = [
   {
     numero: "01",
-    titulo: "Arquitetura Estratégica",
+    titulo: "Corporativo",
     descricao:
-      "Projetos que conectam os espaços aos objetivos do negócio, fortalecendo a identidade da marca, a cultura organizacional e a experiência de clientes e equipes.",
+      "Projetos de arquitetura e interiores para empresas, com soluções alinhadas à identidade, às rotinas e aos objetivos do negócio.",
   },
   {
     numero: "02",
-    titulo: "Neuroarquitetura",
+    titulo: "Comercial",
     descricao:
-      "Aplicação de conhecimentos sobre comportamento, percepção e emoções para criar ambientes que favorecem bem-estar, concentração, produtividade e conexão.",
+      "Lojas, restaurantes e espaços de atendimento planejados para traduzir a marca e acolher clientes e equipes.",
   },
   {
     numero: "03",
-    titulo: "Arquitetura Wellness e Saudável",
+    titulo: "Residencial",
     descricao:
-      "Ambientes pensados para promover saúde e qualidade de vida por meio da iluminação, ergonomia, escolha de materiais, conforto ambiental e conexão com a natureza.",
+      "Espaços pensados para a vida cotidiana, com conforto, funcionalidade e atenção às necessidades de cada morador.",
   },
 ];
 
@@ -102,15 +102,15 @@ const Especialidades = () => {
             variants={headerItemVariants}
             className="mt-7 text-4xl font-light italic leading-tight tracking-[-0.025em] text-[#E9CDA9] sm:text-5xl lg:text-[62px]"
           >
-            Três frentes. Um único rigor
+            Três frentes. Um olhar estratégico
           </motion.h2>
 
           <motion.p
             variants={headerItemVariants}
             className="mx-auto mt-7 max-w-3xl text-base font-light leading-relaxed text-white/65 md:text-[17px]"
           >
-            Concepção arquitetônica, projeto de interiores, sustentabilidade,
-            acessibilidade, racionalização e Visual Merchandising.
+            Arquitetura corporativa, comercial e residencial, desenvolvida com
+            atenção à identidade, às pessoas e ao uso de cada espaço.
           </motion.p>
         </motion.div>
 

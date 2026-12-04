@@ -123,7 +123,7 @@ export default function HeroScroll() {
         className="absolute left-1/2 top-1/2 z-20 w-[calc(100%-40px)] max-w-6xl -translate-x-1/2 -translate-y-1/2 text-center text-white will-change-transform"
       >
         <span className="mb-5 block text-xs font-medium uppercase tracking-[0.35em] md:text-sm">
-          ARQUITETURA CORPORATIVA - DESDE 2003
+          ARQUITETURA E INTERIORES
         </span>
 
         <h1 className="text-5xl font-light leading-[0.95] tracking-[-0.04em] sm:text-6xl md:text-7xl lg:text-8xl">
@@ -132,9 +132,9 @@ export default function HeroScroll() {
         </h1>
 
         <p className="mx-auto mt-7 max-w-2xl text-base leading-7 text-white/80 md:text-lg">
-          Há mais de 25 anos transformando ideias em obras de arte, cobrindo
-          projetos corporativos, comerciais e residenciais com diagnóstico
-          estratégico.
+          Há mais de 30 anos criando projetos corporativos, comerciais e
+          residenciais com um olhar estratégico para os espaços e para as
+          pessoas que os utilizam.
         </p>
 
         {/* Botões */}

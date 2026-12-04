@@ -66,14 +66,15 @@ const Manifesto = () => {
             className="mt-8 max-w-3xl space-y-5 text-base font-light leading-relaxed text-[#56504D] md:text-[17px]"
           >
             <p>
-              Cada ambiente influencia emoções, produtividade, relacionamento e
-              percepção de valor.
+              Os espaços influenciam a saúde física e mental, as emoções, as
+              relações e a forma como as pessoas trabalham e se sentem.
             </p>
 
             <p>
-              Por isso, nosso processo começa com um diagnóstico aprofundado que
-              investiga cultura, objetivos, rotinas e necessidades antes de
-              qualquer decisão de projeto.
+              Com apoio da psicologia ambiental e da neuroarquitetura, nosso
+              olhar considera como luz, conforto, materiais e organização
+              afetam a experiência. Cada decisão parte de um diagnóstico de
+              cultura, objetivos, rotinas e necessidades.
             </p>
           </motion.div>
         </motion.div>

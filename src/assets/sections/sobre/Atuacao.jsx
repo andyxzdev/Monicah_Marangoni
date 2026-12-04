@@ -7,19 +7,19 @@ const areas = [
     numero: "01",
     titulo: "Corporativo",
     descricao:
-      "Projetos construtivos e de interiores, montagem e reforma de escritórios, agências bancárias e retrofit de fachadas. Layout, mobiliário, ambientação e programação visual.",
+      "Arquitetura estratégica para empresas: espaços que acompanham mudanças no negócio, no trabalho e nas necessidades de colaboradores e clientes.",
   },
   {
     numero: "02",
     titulo: "Comercial",
     descricao:
-      "Projetos e montagem de lojas, bares e restaurantes. Conceito, padronização de franquias, aprovação de projetos e acompanhamento de obra.",
+      "Lojas, bares e restaurantes, com conceito, identidade visual, aprovação de projetos e acompanhamento de obra.",
   },
   {
     numero: "03",
     titulo: "Residencial",
     descricao:
-      "Da concepção arquitetônica aos interiores, com funcionalidade, sustentabilidade, acessibilidade e atenção ao orçamento de cada cliente.",
+      "Da concepção arquitetônica aos interiores, com funcionalidade, conforto e atenção às necessidades de cada morador.",
   },
 ];
 

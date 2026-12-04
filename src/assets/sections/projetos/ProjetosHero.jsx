@@ -24,6 +24,10 @@ const categorias = [
     value: "RESIDENCIAL",
   },
   {
+    label: "Saúde",
+    value: "SAUDE",
+  },
+  {
     label: "Social",
     value: "SOCIAL",
   },
@@ -67,7 +71,7 @@ const ProjetosHero = ({ categoriaAtiva, onCategoriaChange }) => {
           variants={itemVariants}
           className="text-[11px] font-medium uppercase tracking-[0.35em] text-[#9A604E] md:text-xs"
         >
-          Portfólio · 2021 — 2026
+          Portfólio
         </motion.span>
 
         <motion.h1

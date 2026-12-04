@@ -122,8 +122,9 @@ const Processo = () => {
             variants={headerItemVariants}
             className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed text-white/70 md:text-[17px]"
           >
-            Cada projeto nasce de um olhar técnico e estratégico, considerando
-            os objetivos da empresa no curto, médio e longo prazo.
+            Nosso olhar holístico e estratégico une rigor técnico, soluções
+            normativas e atenção às pessoas, do desenvolvimento do projeto à
+            execução.
           </motion.p>
         </motion.div>
 

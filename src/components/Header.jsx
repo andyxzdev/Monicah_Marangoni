@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
-import logoM from "../assets/images/logo/M2.webp";
+import logoMonicah from "../assets/images/logo/logomonicah.png";
 
 const socialLinks = {
   linkedin: "#",
@@ -177,18 +177,10 @@ const Header = () => {
           className="flex shrink-0 items-center gap-4"
           aria-label="Voltar ao início"
         >
-          <div
-            className="h-10 w-12 bg-[#733522]"
-            style={{
-              WebkitMaskImage: `url("${logoM}")`,
-              maskImage: `url("${logoM}")`,
-              WebkitMaskPosition: "center",
-              maskPosition: "center",
-              WebkitMaskRepeat: "no-repeat",
-              maskRepeat: "no-repeat",
-              WebkitMaskSize: "contain",
-              maskSize: "contain",
-            }}
+          <img
+            src={logoMonicah}
+            alt=""
+            className="h-10 w-12 object-contain"
           />
 
           <div className="hidden sm:block">

@@ -7,7 +7,7 @@ const indicadores = [
   {
     id: 1,
     tipo: "numero",
-    valor: 25,
+    valor: 30,
     sufixo: "+",
     descricao: "Anos de mercado",
   },

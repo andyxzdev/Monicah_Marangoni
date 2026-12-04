@@ -49,8 +49,8 @@ const SobreHero = () => {
             variants={textVariants}
             className="mt-7 max-w-5xl text-5xl font-light italic leading-[1.02] tracking-[-0.035em] text-[#733522] sm:text-6xl lg:text-[76px]"
           >
-            Arquitetura <span className="text-[#C9A55A]">corporativa</span> com
-            mais de 20 anos de bagagem.
+            Arquitetura <span className="text-[#C9A55A]">estratégica</span> e
+            de negócios, com mais de 30 anos de experiência.
           </motion.h1>
         </motion.div>
 
@@ -126,35 +126,30 @@ const SobreHero = () => {
               amount: 0.25,
             }}
           >
-            <motion.p
+            <motion.h2
               variants={textVariants}
-              className="font-serif text-2xl font-light italic leading-relaxed text-[#733522] md:text-3xl"
+              className="text-4xl font-light italic leading-tight text-[#733522] md:text-5xl"
             >
-              “Um espaço bem projetado é uma ferramenta poderosa de
-              transformação.”
-            </motion.p>
+              Um escritório especializado em{" "}
+              <span className="text-[#C9A55A]">arquitetura estratégica</span>{" "}
+              para empresas, clínicas e residências
+            </motion.h2>
 
             <motion.div
               variants={textVariants}
               className="mt-8 space-y-6 text-base font-light leading-8 text-[#625A56] md:text-[17px]"
             >
               <p>
-                Sou arquiteta especializada em projetos corporativos de alta
-                performance, com foco em ambientes que impulsionam
-                produtividade, bem-estar e identidade empresarial.
+                Desenvolvemos projetos personalizados que unem arquitetura,
+                interiores e neuroarquitetura para criar ambientes mais
+                funcionais, produtivos e alinhados à identidade de cada cliente.
               </p>
 
               <p>
-                Atuo com escuta estratégica e personalizada, entendendo as
-                prioridades de cada cliente para entregar soluções
-                arquitetônicas funcionais, inteligentes e alinhadas aos
-                objetivos do negócio.
-              </p>
-
-              <p>
-                Cada projeto nasce da integração entre arquitetura estratégica,
-                neuroarquitetura e princípios de bem-estar, criando espaços que
-                geram resultados e melhoram a experiência das pessoas.
+                Com um olhar holístico e estratégico, consideramos a identidade
+                do negócio e a experiência de quem vive cada espaço. A arquitetura
+                deve ter propósito, atender às necessidades reais e ir além do
+                básico, sem abrir mão do rigor técnico.
               </p>
             </motion.div>
           </motion.div>

@@ -1,31 +1,41 @@
-import airCharter from "../assets/projetos-atualizados/air-charter.jpg";
-import beetech from "../assets/projetos corporativos/BEETECH- REMESSA ON LINE-20261105T171159Z-1-001/BEETECH- REMESSA ON LINE/capa.jpg";
+import airCharter from "../assets/projetos-apresentacoes/aircharter/cover.jpg";
+import apartamentoDn from "../assets/projetos-apresentacoes/apartamento-dn/cover.jpg";
+import apartamentoRz from "../assets/projetos-apresentacoes/apartamento-rz/cover.jpg";
 import bebemix from "../assets/projetos-atualizados/bebemix.jpg";
-import clinovi1 from "../assets/projetos corporativos/CLINOVI 1-20261105T171232Z-1-001/CLINOVI 1/capa.png";
-import clinovi2 from "../assets/projetos-atualizados/pdf-projetos/clinovi/clinovi-2-osasco.jpg";
-import clinovi3 from "../assets/projetos-atualizados/clinovi-3.jpg";
-import delta from "../assets/projetos-atualizados/delta.jpg";
-import febraban from "../assets/projetos corporativos/FEBRABAN - CYBER 1-20261105T171323Z-1-001/FEBRABAN - CYBER 1/capa.jpg";
-import glanbia from "../assets/projetos-atualizados/glanbia.jpg";
-import gympass1 from "../assets/projetos corporativos/Gympass 1 -20261105T171419Z-1-001/Gympass 1/capa.jpg";
-import gympass2 from "../assets/projetos corporativos/GYMPASS 2-20261105T171438Z-1-001/GYMPASS 2/capa.jpg";
-import gi from "../assets/projetos corporativos/GI_SELECIONADAS-20261105T171346Z-1-001/GI_SELECIONADAS/Ginfor_large size _selecionadas/capa.jpg";
-import marcia from "../assets/projetos-atualizados/marcia-apto-capa.jpg";
-import marilia from "../assets/projetos-atualizados/marilia-juquehy.jpg";
-import monster from "../assets/projetos-galerias/monster/IMG_3728.jpg";
+import beetech from "../assets/projetos-apresentacoes/remessa-online/cover.jpg";
+import casaCampoWm from "../assets/projetos-apresentacoes/casa-campo-wm/cover.jpg";
+import casaPraiaSm from "../assets/projetos-apresentacoes/casa-praia-sm/cover.jpg";
+import clinovi1 from "../assets/projetos-apresentacoes/clinovi-1/cover.jpg";
+import clinovi2 from "../assets/projetos-apresentacoes/clinovi-2/cover.jpg";
+import clinovi3 from "../assets/projetos-apresentacoes/clinovi-3/cover.jpg";
+import delta from "../assets/projetos-apresentacoes/delta/cover.jpg";
+import febraban from "../assets/projetos-apresentacoes/febraban/cover.jpg";
+import febraban3Cover from "../assets/projetos-apresentacoes/febraban-3/cover.jpg";
+import glanbia from "../assets/projetos-apresentacoes/glanbia/cover.jpg";
+import gympass1 from "../assets/projetos-apresentacoes/gympass-1/cover.jpg";
+import gympass2 from "../assets/projetos-apresentacoes/gympass-2/cover.jpg";
+import gi from "../assets/projetos-apresentacoes/ginfor/cover.jpg";
+import marcia from "../assets/projetos-apresentacoes/apartamento-mc/cover.jpg";
+import marilia from "../assets/projetos-apresentacoes/residencia-juquehy/cover.jpg";
+import monster from "../assets/projetos-apresentacoes/monster/cover.jpg";
 import petit from "../assets/projetos-atualizados/petit-patisserie.jpg";
-import quiosque from "../assets/projetos-atualizados/quiosque-igarata.jpg";
-import shoebiz from "../assets/projetos corporativos/SHOEBIZ-20261105T171535Z-1-001/SHOEBIZ/capa.jpg";
+import quiosque from "../assets/projetos-apresentacoes/igarata-quiosque/cover.jpg";
+import residenciaBa from "../assets/projetos-apresentacoes/residencia-ba/cover.jpg";
+import residenciaGiane from "../assets/projetos-apresentacoes/residencia-giane/cover.jpg";
+import residenciaMs from "../assets/projetos-apresentacoes/residencia-ms/cover.jpg";
+import residenciaSantana from "../assets/projetos-apresentacoes/residencia-santana/cover.jpg";
+import residenciaSl from "../assets/projetos-apresentacoes/residencia-sl/cover.jpg";
+import rodobens from "../assets/projetos-apresentacoes/rodobens/cover.jpg";
+import shoebiz from "../assets/projetos-apresentacoes/shoebiz/cover.jpg";
 import zigMundi from "../assets/projetos-atualizados/zig-mundi-londrina.jpg";
 import decorSocial from "../assets/projetos sociais/decor social/SolidRockBrasil_depois_DecorSocial_MathoFotografia_038.jpg";
-import deltaInDeltaCover from "../assets/projetos corporativos/DELTA-20261105T171306Z-1-001/DELTA/IN DELTA/capa.jpg";
-import deltaPaulista2Cover from "../assets/projetos corporativos/DELTA-20261105T171306Z-1-001/DELTA/PAULISTA 2/capa.jpg";
+import deltaInDeltaCover from "../assets/projetos-apresentacoes/delta-in-delta/cover.jpg";
+import deltaPaulista2Cover from "../assets/projetos-apresentacoes/delta-paulista-2/cover.jpg";
 import deltaBerriniCover from "../assets/projetos corporativos/DELTA-20261105T171306Z-1-001/DELTA/RECEPÇÃO BERRINI/capa.jpg";
 import deltaBerrini1 from "../assets/projetos corporativos/DELTA-20261105T171306Z-1-001/DELTA/RECEPÇÃO BERRINI/Imagem23.jpg";
 import deltaBerrini2 from "../assets/projetos corporativos/DELTA-20261105T171306Z-1-001/DELTA/RECEPÇÃO BERRINI/Imagem24.jpg";
 import deltaBerrini3 from "../assets/projetos corporativos/DELTA-20261105T171306Z-1-001/DELTA/RECEPÇÃO BERRINI/Imagem25.jpg";
-import rodobens from "../assets/projetos-atualizados/pdf-projetos/rodobens/rodobens-recepcao.jpg";
-import deltaPaulista1Recepcao from "../assets/projetos-atualizados/pdf-projetos/paulista1-recepcao/paulista1-recepcao-capa.jpg";
+import deltaPaulista1Recepcao from "../assets/projetos-apresentacoes/delta-paulista-1/cover.jpg";
 import { imagensPorProjeto } from "./projetoGalerias";
 
 const informacoesPorProjeto = {
@@ -88,7 +98,7 @@ const informacoesPorProjeto = {
     {
       titulo: "Escopo",
       texto:
-        "Projeto de arquitetura e interiores para uma rede de varejo com mais de 50 lojas, em Pinheiros, São Paulo. São 1.400 m², divididos entre 700 m² de escritório e 700 m² de centro logístico, com layout open space e modelo Activity Based Design / Smart Working.",
+        "Retrofit, arquitetura, interiores e identidade visual para uma rede de varejo com mais de 50 lojas, em Pinheiros, São Paulo. São 1.400 m², divididos entre 700 m² de escritório e 700 m² de centro logístico, com layout open space e modelo Activity Based Design / Smart Working.",
     },
     {
       titulo: "Espaços de trabalho",
@@ -133,7 +143,7 @@ const informacoesPorProjeto = {
     {
       titulo: "Projeto",
       texto:
-        "Serviço personalizado de fretamento de aeronaves, jatos executivos, helicóptero e táxi aéreo. Na unidade Brasil – Funchal, o trabalho incluiu ambientação de interiores e tratamento acústico, adaptando o espaço para melhorar a acústica e reforçar a identidade visual.",
+        "Retrofit e identidade visual para a unidade Brasil – Funchal de uma empresa de fretamento de aeronaves, jatos executivos, helicóptero e táxi aéreo. O trabalho incluiu ambientação de interiores e tratamento acústico, adaptando o espaço e reforçando a identidade da marca.",
     },
   ],
   delta: [
@@ -189,6 +199,74 @@ const informacoesPorProjeto = {
         "O anexo foi planejado para apoiar a área da piscina em diferentes horários e temperaturas, integrando os espaços internos e externos com amplas aberturas de vidro. O volume usa painéis ripados de madeira cumaru e reúne área de estar, piano e toca-discos entre materiais naturais.",
     },
   ],
+  "residencia-sl": [
+    {
+      titulo: "Escopo",
+      texto:
+        "Modernização do quiosque existente na área de lazer e ampliação da casa principal. Serviços de projeto, obra e assessoria.",
+    },
+  ],
+  "residencia-ms": [
+    {
+      titulo: "Escopo",
+      texto: "Ampliação residencial e reforma completa em uma residência no Morumbi.",
+    },
+  ],
+  "casa-praia-sm": [
+    {
+      titulo: "Casa de praia no Guarujá",
+      texto:
+        "Reforma completa de uma residência de 500 m², com seis suítes, salas de estar, jantar, íntima e de jogos. O projeto modernizou as instalações, incluiu aquecimento solar e ar-condicionado e integrou a área de lazer com sala de jogos, churrasqueira, piscina e sauna.",
+    },
+  ],
+  "residencia-ba": [
+    {
+      titulo: "Reforma e ambientação",
+      texto:
+        "Reforma de residência familiar no Morumbi, com integração entre cozinha, estar e piscina no térreo, além da ampliação da suíte principal e atualização dos banheiros e dormitórios. Serviços de projeto, obra e assessoria.",
+    },
+  ],
+  "marilia-juquehy": [
+    {
+      titulo: "Área externa",
+      texto: "Projeto residencial em Juquehy com foco na área externa.",
+    },
+  ],
+  "casa-campo-wm": [
+    {
+      titulo: "Casa de campo em Igaratá",
+      texto:
+        "Residência de 400 m² com seis suítes, salas de estar, jantar, íntima e de jogos, além de churrasqueira e piscina. O projeto incluiu aquecimento solar, ar-condicionado e biodigestor. Serviços de projeto, obra e assessoria.",
+    },
+  ],
+  "apartamento-rz": [
+    {
+      titulo: "Apartamento em Moema",
+      texto:
+        "Reforma de apartamento de 300 m², com atualização das instalações elétricas, hidráulicas e de ar-condicionado. O layout, os pisos, forros, iluminação e mobiliário das áreas sociais também foram renovados.",
+    },
+  ],
+  "apartamento-dn": [
+    {
+      titulo: "Apartamento em Santana",
+      texto:
+        "Projeto completo para um casal de mais de 80 anos, com soluções contemporâneas para a residência. Serviços de projeto, obra e assessoria.",
+    },
+  ],
+  "residencia-giane": [
+    {
+      titulo: "Área de lazer",
+      texto:
+        "Ampliação da piscina e criação de um espaço gourmet integrado à área de relaxamento. Serviços de projeto, obra e assessoria.",
+    },
+  ],
+  "marcia-apto": [
+    {
+      titulo: "Apartamento em Higienópolis",
+      texto:
+        "Reforma de apartamento de 180 m², com modernização das instalações elétricas, hidráulicas e de ar-condicionado, além da atualização do layout, acabamentos, forros, iluminação e mobiliário das áreas sociais.",
+    },
+  ],
   rodobens: [
     {
       titulo: "Projeto",
@@ -226,7 +304,7 @@ const subprojetosPorProjeto = {
       id: "clinovi-2",
       titulo: "Unidade 2 · Osasco",
       imagem: clinovi2,
-      imagensAdicionais: [],
+      imagensAdicionais: imagensPorProjeto["clinovi-2"] ?? [],
     },
     {
       id: "clinovi-3",
@@ -277,6 +355,7 @@ const subprojetosPorProjeto = {
     {
       id: "febraban-3",
       titulo: "Unidade 3 · Projeto 3D",
+      imagem: febraban3Cover,
       imagensAdicionais: imagensPorProjeto["febraban-3"] ?? [],
       informacoes: [
         {
@@ -290,11 +369,11 @@ const subprojetosPorProjeto = {
 };
 
 const catalogoProjetos = [
-  ["monster", monster, "CORPORATIVO", "Monster"],
-  ["gympass", gympass1, "CORPORATIVO", "Gympass"],
-  ["beetech", beetech, "CORPORATIVO", "Beetech · Remessa Online"],
+  ["monster", monster, "CORPORATIVO", "Monster Energy"],
+  ["gympass", gympass1, "CORPORATIVO", "Gympass · Wellhub"],
+  ["beetech", beetech, "CORPORATIVO", "Remessa Online"],
   ["shoebiz", shoebiz, "CORPORATIVO", "Shoebiz"],
-  ["clinovi", clinovi1, "CORPORATIVO", "Clínicas Clinovi"],
+  ["clinovi", clinovi1, "SAUDE", "Clínicas Clinovi"],
   ["air-charter", airCharter, "CORPORATIVO", "Air Charter"],
   ["delta", delta, "CORPORATIVO", "Delta"],
   ["glanbia", glanbia, "CORPORATIVO", "Glanbia"],
@@ -304,6 +383,15 @@ const catalogoProjetos = [
   ["quiosque-igarata", quiosque, "RESIDENCIAL", "Res. Igaratá"],
   ["marilia-juquehy", marilia, "RESIDENCIAL", "Marília · Juquehy"],
   ["marcia-apto", marcia, "RESIDENCIAL", "Márcia · Apartamento"],
+  ["residencia-sl", residenciaSl, "RESIDENCIAL", "Residência S|L"],
+  ["residencia-ms", residenciaMs, "RESIDENCIAL", "Residência M|S · Morumbi"],
+  ["casa-praia-sm", casaPraiaSm, "RESIDENCIAL", "Casa de praia S|M · Guarujá"],
+  ["residencia-ba", residenciaBa, "RESIDENCIAL", "Residência B|A · Morumbi"],
+  ["casa-campo-wm", casaCampoWm, "RESIDENCIAL", "Casa de campo W|M · Igaratá"],
+  ["apartamento-rz", apartamentoRz, "RESIDENCIAL", "Apartamento R|Z · Moema"],
+  ["apartamento-dn", apartamentoDn, "RESIDENCIAL", "Apartamento D|N · Santana"],
+  ["residencia-giane", residenciaGiane, "RESIDENCIAL", "Residência Giane"],
+  ["residencia-santana", residenciaSantana, "RESIDENCIAL", "Residência · Santana"],
   ["bebemix", bebemix, "COMERCIAL", "BebêMix"],
   ["petit-patisserie", petit, "COMERCIAL", "Petit Patisserie"],
   ["zig-mundi", zigMundi, "COMERCIAL", "Zig Mundi · Londrina"],
@@ -314,6 +402,7 @@ const catalogoProjetos = [
   categoria,
   categoriaLabel: {
     CORPORATIVO: "Arquitetura corporativa",
+    SAUDE: "Arquitetura para saúde",
     RESIDENCIAL: "Arquitetura residencial",
     COMERCIAL: "Arquitetura comercial",
     SOCIAL: "Projeto social",
@@ -321,7 +410,7 @@ const catalogoProjetos = [
   titulo,
   tamanho: index % 6 === 0 ? "destaque" : index % 3 === 1 ? "alto" : "normal",
   subprojetos: subprojetosPorProjeto[id] ?? [],
-  subcategoria: id === "air-charter" ? "RETROFIT" : null,
+  subcategoria: ["air-charter", "shoebiz"].includes(id) ? "RETROFIT" : null,
 })).map((projeto) => ({
   ...projeto,
   imagensAdicionais: projeto.subprojetos.length
@@ -347,6 +436,17 @@ const idsProjetosVisiveis = new Set([
   "febraban",
   "rodobens",
   "quiosque-igarata",
+  "marilia-juquehy",
+  "marcia-apto",
+  "residencia-sl",
+  "residencia-ms",
+  "casa-praia-sm",
+  "residencia-ba",
+  "casa-campo-wm",
+  "apartamento-rz",
+  "apartamento-dn",
+  "residencia-giane",
+  "residencia-santana",
 ]);
 
 const idsSubprojetosVisiveis = {
@@ -358,7 +458,7 @@ const idsSubprojetosVisiveis = {
     "clinovi-4",
     "clinovi-5",
   ]),
-  delta: new Set(["delta-in-delta", "delta-paulista-1"]),
+  delta: new Set(["delta-in-delta", "delta-paulista-1", "delta-paulista-2"]),
   febraban: new Set(["febraban-1", "febraban-3"]),
 };
 

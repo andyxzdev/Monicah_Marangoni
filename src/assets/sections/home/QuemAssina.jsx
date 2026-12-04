@@ -95,35 +95,40 @@ const QuemAssina = () => {
             01 · Quem assina
           </motion.span>
 
-          <motion.h2
+          <motion.h1
             variants={itemVariants}
             className="mt-8 max-w-4xl text-4xl font-light italic leading-[1.05] tracking-[-0.025em] text-[#733522] sm:text-5xl lg:text-[62px]"
           >
-            Um escritório especializado em{" "}
-            <span className="text-[#C9A55A]">arquitetura estratégica</span> para
-            empresas, clínicas e residências
-          </motion.h2>
+            “Um espaço bem projetado é uma ferramenta poderosa de transformação.”
+          </motion.h1>
 
           <motion.div
             variants={itemVariants}
             className="mt-8 max-w-3xl space-y-5 text-base font-light leading-relaxed text-[#56504D] md:text-[17px]"
           >
             <p>
-              Desenvolvemos projetos personalizados que unem arquitetura,
-              interiores e neuroarquitetura para criar ambientes mais
-              funcionais, produtivos e alinhados à identidade de cada cliente.
+              Sou Monicah Marangoni, arquiteta. Desenvolvo projetos com um olhar
+              holístico e estratégico, conectando os espaços à identidade dos
+              negócios e à experiência de quem os utiliza.
             </p>
 
             <p>
-              Ao invés de focar na trajetória individual, apresentamos a
-              experiência construída ao longo de mais de duas décadas de
-              atuação.
+              Cada trabalho parte da escuta e do entendimento das necessidades
+              de clientes, equipes e novos consumidores. A arquitetura pode
+              apoiar mudanças, rebranding e retrofit com propósito e
+              intencionalidade.
+            </p>
+
+            <p>
+              O foco humano orienta as escolhas, junto ao rigor técnico, às
+              normas e às soluções que vão além do básico para melhorar a
+              vivência de cada ambiente.
             </p>
           </motion.div>
 
           <motion.a
             variants={itemVariants}
-            href="#escritorio"
+            href="/sobre"
             className="group mt-10 inline-flex items-center gap-5 border-b border-[#8A4B3A] pb-2 text-xs font-medium uppercase tracking-[0.3em] text-[#8A4B3A] transition-colors duration-300 hover:border-[#C9A55A] hover:text-[#C9A55A] md:text-sm"
             whileHover={{
               x: 5,
